@@ -1,0 +1,602 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-pink: #ED017F;
+    --primary-grey: #676767;
+    --theme-grey: #999999;
+    --text-dark: #343434;
+    --white: #fff;
+    --heading-black: #010101;
+    --para-text: #676767;
+    --section-bg: #FEF9FC;
+    --h5-text-black: #363940;
+}
+
+@font-face {
+    font-family: "Metropolis";
+    src: url("fonts/metropolis/Metropolis-Medium.otf") format("opentype");
+}
+
+body {
+    font-family: "Metropolis";
+    font-weight: 500;
+    line-height: 1.55;
+    font-size: 16px;
+    color: var(--theme-grey);
+}
+
+.container {
+    max-width: 1394px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul li {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.col45 {
+    max-width: 45%;
+    flex: 0 0 45%;
+    padding: 0 15px;
+}
+
+.col55 {
+    max-width: 55%;
+    flex: 0 0 55%;
+    padding: 0 15px;
+}
+
+.col25 {
+    max-width: 25%;
+    flex: 0 0 25%;
+    padding: 0 15px;
+}
+
+.cmn-gap {
+    padding: 99px 0;
+}
+
+.header {
+    /* padding: 20px 0; */
+    padding: 15px 0;
+}
+
+.brand a {
+    max-width: 175px;
+    display: block;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-links {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    text-align: center;
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+}
+
+.navlinks li {
+    padding: 0 18px;
+}
+
+.navlinks li a {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #000;
+    transition: 0.5s ease all;
+}
+
+.navlinks li a:hover {
+    color: var(--primary-pink);
+}
+
+.headerbtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cmn-btn {
+    display: inline-block;
+    background-color: var(--primary-pink);
+    color: var(--white);
+    padding: 16px 40px;
+    letter-spacing: 2px;
+    transition: 0.5s ease;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.cmn-btn span {
+    display: inline-block;
+    text-transform: lowercase;
+}
+
+.cmn-btn:hover {
+    background: var(--text-dark);
+    color: var(--primary-pink);
+}
+
+.search {
+    padding-right: 30px;
+}
+
+.search i {
+    color: var(--primary-pink);
+    font-size: 20px;
+}
+
+.bannerbtn .cmn-btn {
+    font-size: 12px;
+    padding: 13px 20px;
+    max-width: 157px;
+    line-height: 1.66;
+    margin-right: 20px;
+
+}
+
+h1 {
+    font-family: "Metropolis" serif;
+    font-size: 57px;
+    max-width: 435px;
+    color: var(--heading-black);
+    margin-bottom: 33px;
+    font-weight: bold;
+    line-height: 1.19;
+}
+
+.bannercontent {
+    padding: 105px 0;
+}
+
+.bannercontent h1 {
+    margin-bottom: 36px;
+    max-width: 435px;
+}
+
+.bannercontent p {
+    color: var(--para-text);
+    max-width: 391.74px;
+    margin-bottom: 38px;
+}
+
+.main-img,
+.main-img img {
+    position: relative;
+}
+
+.carloan {
+    position: absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    max-width: 197.57px;
+    padding: 20px 30px;
+    background: var(--white);
+    box-shadow: 4px 4px 58px 0 rgba(0, 0, 0, 0.12);
+    border-radius: 55px;
+}
+
+.carloan span,
+.homeloan span {
+    text-wrap: nowrap;
+    padding-left: 15px;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.homeloan {
+    position: absolute;
+    top: 20%;
+    right: 40px;
+    display: flex;
+    align-items: center;
+    max-width: 197.57px;
+    padding: 20px 30px;
+    background: var(--white);
+    box-shadow: 4px 4px 58px 0 rgba(0, 0, 0, 0.12);
+    border-radius: 55px;
+}
+
+.bannercontent p {
+    max-width: 391px;
+    color: var(--primary-grey);
+    margin-bottom: 38px;
+}
+
+.bannerbtn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 372px;
+    height: 46px;
+    margin-bottom: 50px;
+}
+
+.snd-btn {
+    display: inline-block;
+    font-size: 12px;
+    background-color: var(--white);
+    color: var(--primary-pink);
+    border: 1px solid var(--primary-pink);
+    padding: 13px 20px;
+    letter-spacing: 2px;
+    transition: 0.5s ease;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.bannercontent .info {
+    width: 273px;
+    display: flex;
+    align-items: center;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    margin-top: 47px;
+
+}
+.call a,
+.social-icons {
+    display: flex;
+    align-items: center;
+}
+
+.call a span {
+    display: inline-block;
+    padding-left: 13px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.29;
+    color: var(--heading-black);
+}
+
+.social {
+    padding-left: 30px;
+}
+
+.social-icons {
+    margin: 0 -8px;
+    padding-left: 11px;
+    border-left: 1px solid #cccccc;
+}
+
+.social-icons li {
+    padding: 0 8px;
+    transition: 0.5s ease-in;
+    transform: scale(0.9);
+}
+
+.social-icons li:hover {
+    transform: scale(1.2);
+}
+
+.social-icons li a i {
+    font-size: 22px;
+}
+
+.social-icons li:nth-child(1) a i {
+    color: #4b7fcd;
+}
+
+.social-icons li:nth-child(2) a i {
+    color: #ff0000;
+}
+
+.social-icons li:nth-child(3) a i {
+    color: #4a71fb;
+}
+
+.social-icons li:nth-child(4) a i {
+    color: #ED017F;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.07;
+    color: var(--heading-black);
+    text-transform: capitalize;
+}
+
+.h2-title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.07;
+    color: var(--heading-black);
+    text-transform: capitalize;
+}
+
+h3 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.27;
+    color: var(--heading-black);
+    text-transform: capitalize;
+}
+
+h4 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.0;
+    margin-bottom: 15px;
+    color: var(--heading-black);
+    text-transform: capitalize;
+}
+
+h5 {
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.66;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--h5-text-black);
+}
+
+h6 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.22;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    color: var(--h5-text-black);
+}
+
+.Customer-text-content h3 {
+    margin-bottom: 20px;
+}
+
+.Customer-text-content p {
+    font-size: 16px;
+    max-width: 622px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.Customer-text-content {
+    text-align: center;
+    margin-bottom: 102px;
+}
+
+.customer-exp-card {
+    max-width: 259px;
+    margin: 0 26px;
+    padding: 24px
+}
+
+.customer-exp-card p {
+    max-width: 160px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.71;
+}
+
+.customer-exp .row {
+
+    justify-content: space-between;
+}
+
+.customer-exp-card img {
+    margin-bottom: 21px;
+    font-size: 37px;
+}
+
+.services {
+    background-color: var(--section-bg);
+}
+
+.service-text-content {
+    text-align: center;
+    margin-bottom: 66px;
+}
+
+.service-text-content h3 {
+    margin-bottom: 16px;
+}
+
+.service-text-content p {
+    width: 700px;
+    padding: 0 25px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 68px;
+}
+
+.service-card,
+.srevice-card-title {
+    max-width: 254px;
+}
+
+.srevice-card-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.srevice-card-title h5 {
+    max-width: 195px;
+}
+
+.service-btn {
+    display: inline-block;
+    width: 37px;
+    height: 37px;
+    padding: 8px;
+    text-align: center;
+    background-color: #FCE0EF;
+    border-radius: 55px;
+    color: var(--primary-pink);
+}
+
+.service-card img {
+    margin-bottom: 22px;
+}
+
+.service-loan-card .row {
+
+    justify-content: space-between;
+}
+
+.service-loan-card .col25 {
+    max-width: 254px;
+    padding: 0;
+}
+
+.our-service .row {
+
+    justify-content: space-between;
+}
+
+.our-service .col25 {
+    max-width: 254px;
+}
+
+.our-results {
+    padding: 99px 0;
+}
+
+.our-heading {
+    text-align: center;
+    margin-bottom: 98px;
+}
+
+.our-heading h2 {
+    margin-bottom: 31px;
+}
+
+.our-heading p {
+    max-width: 520.6px;
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 0 auto;
+    color: var(--text-grey);
+}
+
+.results-card .h2-title {
+    margin-bottom: 19px;
+}
+
+.results-card p {
+    max-width: 172px;
+    color: var(--para-text);
+    margin-bottom: 75px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.our-results .row :nth-child(1) h4:hover {
+    color: var(--primary-pink);
+}
+
+.footer {
+    padding: 87px 0;
+}
+
+.footer-cards-full-lists {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-first-text h5 {
+    max-width: 175px;
+    margin-bottom: 26px;
+    text-transform: capitalize;
+}
+
+.footer-first-text p {
+    max-width: 180px;
+    font-size: 14px;
+    color: var(--para-text);
+    line-height: 1.5;
+    text-transform: capitalize;
+    margin-bottom: 45px;
+}
+
+.footer-social-media .social-icons {
+    padding-left: 0px;
+    border: none;
+}
+
+.footer-social-media .social-icons li {
+    padding-left: 0px;
+}
+
+.footer-cards-lists h5 {
+    margin-bottom: 26px;
+    text-transform: capitalize;
+}
+
+.footer-lists li {
+    margin: 10px 0;
+    color: var(--para-text);
+    text-transform: capitalize;
+    line-height: 1.6;
+}
+
+.footer-call {
+    margin: 113px 0;
+}
+
+.footer-lists li a {
+    color: var(--para-text);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-lists li a:hover {
+    color: var(--primary-pink);
+}
+.hamburger{
+    position: absolute;
+    right: 20px;
+    display: none;
+    cursor: pointer;
+    width: 30px;
+    height: 25px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+}
+
+.hamburger .bar{
+    width: 100%;
+    height: 4px;
+    background-color: var(--text-dark);
+    border-radius: 5px;
+}
